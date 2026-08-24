@@ -1,0 +1,12 @@
+{
+  "RULE-0088": {
+    "rule_candidate_id": "RULE-0088",
+    "part_family": "SPINDLE_HOUSING",
+    "statement": "실링 그루브(seal_groove) 면은 평면도 0.05 이하",
+    "rule_type": "TOLERANCE",
+    "evidence": [{"drawing_id": "D-001", "object_id": "GDT_0038"}],
+    "confidence": 1.0,
+    "conflicts_with": [],
+    "status": "APPROVED"
+  }
+}

@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+data/rejection_ledger.json
+data/part_family_memory.json
+data/knowledge_base.json
+.venv/
+venv/

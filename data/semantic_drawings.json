@@ -1,0 +1,61 @@
+{
+  "D-001": {
+    "drawing_id": "D-001",
+    "part_family": "SPINDLE_HOUSING",
+    "views": {
+      "V-FRONT": {"view_type": "FRONT", "object_ids": ["GDT_0037", "DIM_0101"]},
+      "V-SECTION-AA": {"view_type": "SECTION", "object_ids": ["GDT_0038"]}
+    },
+    "objects": {
+      "GDT_0037": {
+        "object_id": "GDT_0037", "type": "GDT", "view_id": "V-FRONT",
+        "feature": "bearing_seat_face", "tolerance_type": "PERPENDICULARITY",
+        "tolerance_value": 0.01, "datum": "A", "bbox_pt": [113.4, 204.0, 132.9, 215.0]
+      },
+      "DIM_0101": {
+        "object_id": "DIM_0101", "type": "DIM", "view_id": "V-FRONT",
+        "feature": "bearing_seat_face", "dim_type": "DIAMETER", "value": 62.0,
+        "bbox_pt": [140.0, 204.0, 160.0, 215.0]
+      },
+      "GDT_0038": {
+        "object_id": "GDT_0038", "type": "GDT", "view_id": "V-SECTION-AA",
+        "feature": "seal_groove", "tolerance_type": "FLATNESS",
+        "tolerance_value": 0.03, "datum": null, "bbox_pt": [595.3, 189.8, 604.2, 200.8]
+      }
+    }
+  },
+  "D-014": {
+    "drawing_id": "D-014",
+    "part_family": "SPINDLE_HOUSING",
+    "views": {
+      "V-FRONT": {"view_type": "FRONT", "object_ids": ["GDT_0009", "DIM_0055"]}
+    },
+    "objects": {
+      "GDT_0009": {
+        "object_id": "GDT_0009", "type": "GDT", "view_id": "V-FRONT",
+        "feature": "bearing_seat_face", "tolerance_type": "PERPENDICULARITY",
+        "tolerance_value": 0.01, "datum": "A", "bbox_pt": [110.0, 200.0, 130.0, 211.0]
+      },
+      "DIM_0055": {
+        "object_id": "DIM_0055", "type": "DIM", "view_id": "V-FRONT",
+        "feature": "bearing_seat_face", "dim_type": "DIAMETER", "value": 58.0,
+        "bbox_pt": [138.0, 200.0, 158.0, 211.0]
+      }
+    }
+  },
+  "D-022": {
+    "drawing_id": "D-022",
+    "part_family": "SPINDLE_HOUSING",
+    "views": {
+      "V-FRONT": {"view_type": "FRONT", "object_ids": ["GDT_0071"]}
+    },
+    "objects": {
+      "GDT_0071": {
+        "object_id": "GDT_0071", "type": "GDT", "view_id": "V-FRONT",
+        "feature": "bearing_seat_face", "tolerance_type": "PERPENDICULARITY",
+        "tolerance_value": 0.02, "datum": "A", "bbox_pt": [112.0, 202.0, 131.0, 213.0],
+        "note": "반증 후보: 동일 feature인데 tolerance_value가 0.01이 아닌 0.02로 기입된 사례"
+      }
+    }
+  }
+}
